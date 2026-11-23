@@ -27,11 +27,16 @@ Since most of my time there was documentation maintenance, it is quite difficult
   - [Deploying a stream or stream group](https://infozone.atlassian.net/wiki/x/KIC0RQ)
   - [Undeploying a stream or stream group](https://infozone.atlassian.net/wiki/x/MACmRQ)
  
-## Open Source contributions
+## Open Source contributions (last updated 23rd November 2026)
 I have also contributed documentation work to open source projects on GitHub.
 
-### [Kamra PMS](https://github.com/Kamra-PMS/kamra-pms)
-- **Issue:** [Docs: tutorial, write your first country pack](https://github.com/Kamra-PMS/kamra-pms/issues/258)
-- **Description:** The project required a tutorial for creating country packs that are preset configurations that would populate foundational setups. Aside from writing the tutorial itself (in markdown) according to their contribution guidelines and style guide, the doc also had to be embedded to other pages in the repo and their doc site through their static site generator doc structure. 
-- **PR:** [362](https://github.com/Kamra-PMS/kamra-pms/pull/362), [363](https://github.com/Kamra-PMS/kamra-pms/pull/363)
-- **Final Output:** [Write a country pack](https://kamrapms.com/docs/write-a-country-pack)
+<!-- CONTRIBUTIONS:START -->
+- [Aegis](https://github.com/antropos17/Aegis) ([Case Study](OpenSourceContributions/aegis.md))
+- [Floe](https://github.com/jannskiee/floe) ([Case Study](OpenSourceContributions/floe.md))
+- [Kamra PMS](https://github.com/Kamra-PMS/kamra-pms) ([Case Study](OpenSourceContributions/kamrapms.md))
+- [Lithent](https://github.com/superlucky84/lithent) ([Case Study](OpenSourceContributions/lithent.md))
+- [Loom](https://github.com/ClickHouse/loom) ([Case Study](OpenSourceContributions/loom.md))
+- [prod-forge/terraform](https://github.com/prod-forge/terraform) ([Case Study](OpenSourceContributions/prod-forge.md))
+- [Tracekit](https://github.com/Cygnux-Labs/Tracekit) ([Case Study](OpenSourceContributions/tracekit.md))
+<!-- CONTRIBUTIONS:END -->
+
