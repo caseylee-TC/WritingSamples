@@ -1,5 +1,7 @@
 # [Commune](https://github.com/Haseeb-MernStack/commune)
 
+I wrote an OpenAPI 3.1 reference by hand for Commune's API, covering 87 operations in 14 groups. I checked sign-in rules and rate limits against the code and listed where the existing docs disagreed with it.
+
 ## The issue
 
 **Issue:** [Write an API reference for the public endpoints](https://github.com/Haseeb-MernStack/commune/issues/134)

@@ -4,6 +4,10 @@ Each case study in OpenSourceContributions/ must start with a heading of the for
 
     # [Project name](https://github.com/owner/repo)
 
+followed by a short summary paragraph (one or two sentences) before the first
+"## " section. The summary is shown as a nested bullet under the project in the README; a case
+study without one is still listed, with a warning.
+
 The list is written between the CONTRIBUTIONS:START and CONTRIBUTIONS:END
 markers in README.md. Anything outside the markers is left untouched.
 """
@@ -28,14 +32,22 @@ def ordinal(day: int) -> str:
 
 
 def read_entry(path: Path):
-    for line in path.read_text(encoding="utf-8").splitlines():
-        if line.strip():
-            match = HEADING.match(line.strip())
-            if match:
-                return match["name"].strip(), match["url"].strip()
+    lines = [line.strip() for line in path.read_text(encoding="utf-8").splitlines()]
+    lines = [line for line in lines if line]
+    match = HEADING.match(lines[0]) if lines else None
+    if not match:
+        print(f"Skipped {path.name}: first line is not '# [Name](repo-url)'", file=sys.stderr)
+        return None
+
+    summary_lines = []
+    for line in lines[1:]:
+        if line.startswith("#"):
             break
-    print(f"Skipped {path.name}: first line is not '# [Name](repo-url)'", file=sys.stderr)
-    return None
+        summary_lines.append(line)
+    summary = " ".join(summary_lines)
+    if not summary:
+        print(f"Warning: {path.name} has no summary paragraph under its heading", file=sys.stderr)
+    return match["name"].strip(), match["url"].strip(), summary
 
 
 def main() -> int:
@@ -43,9 +55,12 @@ def main() -> int:
     for path in sorted(FOLDER.glob("*.md")):
         entry = read_entry(path)
         if entry:
-            name, url = entry
+            name, url, summary = entry
             link = f"{FOLDER.name}/{path.name}"
-            entries.append((name.lower(), f"- [{name}]({url}) ([Case Study]({link}))"))
+            line = f"- [{name}]({url}) ([Case Study]({link}))"
+            if summary:
+                line += f"\n    - {summary}"
+            entries.append((name.lower(), line))
 
     block = "\n".join(line for _, line in sorted(entries))
     readme = README.read_text(encoding="utf-8")

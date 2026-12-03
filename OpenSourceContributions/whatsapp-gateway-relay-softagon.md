@@ -1,4 +1,7 @@
 # [Softagon Relay](https://github.com/SoftagonSistemas/whatsapp-gateway-relay-softagon)
+
+As a native speaker, I reviewed the Malay console text and documentation of Softagon Relay, a WhatsApp gateway, so they read as natural Malaysian Malay rather than Indonesian. I kept technical terms, translation keys and placeholders unchanged.
+
 ## The issue
 
 **Issue:** [[ms] Semakan Bahasa Melayu: i18n + docs/ms](https://github.com/SoftagonSistemas/whatsapp-gateway-relay-softagon/issues/11)

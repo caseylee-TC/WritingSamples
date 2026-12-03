@@ -32,14 +32,22 @@ I have also contributed documentation work to open source projects on GitHub.
 
 <!-- CONTRIBUTIONS:START -->
 - [Aegis](https://github.com/antropos17/Aegis) ([Case Study](OpenSourceContributions/aegis.md))
+    - I wrote a user guide for the **Compare a returned result** control in Aegis, a Windows app that monitors local AI agents. It explains how to import a result and read the **Changes** and **Coverage** sections, and what the comparison cannot check.
 - [Commune](https://github.com/Haseeb-MernStack/commune) ([Case Study](OpenSourceContributions/commune.md))
+    - I wrote an OpenAPI 3.1 reference by hand for Commune's API, covering 87 operations in 14 groups. I checked sign-in rules and rate limits against the code and listed where the existing docs disagreed with it.
 - [Floe](https://github.com/jannskiee/floe) ([Case Study](OpenSourceContributions/floe.md))
+    - I added a section to Floe's relay docs that lists the addresses and ports a firewall has to allow for its secure file transfers. I checked each address, port and claim against the code and cited the source of each in the pull request.
 - [Kamra PMS](https://github.com/Kamra-PMS/kamra-pms) ([Case Study](OpenSourceContributions/kamrapms.md))
+    - I wrote a step-by-step tutorial for Kamra PMS, an open-source hotel management system, that shows Python developers how to build, register and test a country pack, the module that sets each country's tax and invoice rules.
 - [Lithent](https://github.com/superlucky84/lithent) ([Case Study](OpenSourceContributions/lithent.md))
+    - I added a Server Rendering guide page to the documentation site of Lithent, a lightweight virtual DOM library. It has server and client examples and an API table, and is registered under English and Korean routes.
 - [Loom](https://github.com/ClickHouse/loom) ([Case Study](OpenSourceContributions/loom.md))
+    - I added a Python call example for the `code.bisect_candidates` operation to the docs of Loom, ClickHouse's memory and code-index service for AI agents. I also noted the PR history it needs and that its score ranks candidates without proving a cause.
 - [prod-forge/terraform](https://github.com/prod-forge/terraform) ([Case Study](OpenSourceContributions/prod-forge.md))
-- [Project name](https://github.com/owner/repo) ([Case Study](OpenSourceContributions/trail.md))
+    - I corrected an RDS connections alarm in this AWS Terraform setup whose text said "about 80%" for both environments, which is only right for dev. I fixed the wording across the alarm, variables and comments, and regenerated the module READMEs with terraform-docs.
 - [Softagon Relay](https://github.com/SoftagonSistemas/whatsapp-gateway-relay-softagon) ([Case Study](OpenSourceContributions/whatsapp-gateway-relay-softagon.md))
+    - As a native speaker, I reviewed the Malay console text and documentation of Softagon Relay, a WhatsApp gateway, so they read as natural Malaysian Malay rather than Indonesian. I kept technical terms, translation keys and placeholders unchanged.
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit) ([Case Study](OpenSourceContributions/tracekit.md))
+    - I wrote an API reference for the signer's HTTPS RPC in Tracekit, a tool that records what AI agents do as signed logs. I also wrote a script that generates the field tables from the code and a test that fails when the page is out of date.
 <!-- CONTRIBUTIONS:END -->
 

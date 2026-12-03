@@ -1,5 +1,7 @@
 # [Aegis](https://github.com/antropos17/Aegis)
 
+I wrote a user guide for the **Compare a returned result** control in Aegis, a Windows app that monitors local AI agents. It explains how to import a result and read the **Changes** and **Coverage** sections, and what the comparison cannot check.
+
 ## The issue
 
 **Issue:** [docs: explain the returned-result comparison workflow in Local security](https://github.com/antropos17/Aegis/issues/1221)

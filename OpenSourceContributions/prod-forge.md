@@ -1,4 +1,7 @@
 # [prod-forge/terraform](https://github.com/prod-forge/terraform)
+
+I corrected an RDS connections alarm in this AWS Terraform setup whose text said "about 80%" for both environments, which is only right for dev. I fixed the wording across the alarm, variables and comments, and regenerated the module READMEs with terraform-docs.
+
 ## The issue
 
 **Issue:** [Fix the RDS connections alarm wording: 80% is only right for dev](https://github.com/prod-forge/terraform/issues/1)

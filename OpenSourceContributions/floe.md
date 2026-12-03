@@ -1,5 +1,7 @@
 # [Floe](https://github.com/jannskiee/floe)
 
+I added a section to Floe's relay docs that lists the addresses and ports a firewall has to allow for its secure file transfers. I checked each address, port and claim against the code and cited the source of each in the pull request.
+
 ## The issue
 
 **Issue:** [Docs: say which addresses and ports a firewall has to allow for floe.one](https://github.com/jannskiee/floe/issues/793)

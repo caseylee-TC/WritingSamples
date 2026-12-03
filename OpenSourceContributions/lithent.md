@@ -1,4 +1,7 @@
 # [Lithent](https://github.com/superlucky84/lithent)
+
+I added a Server Rendering guide page to the documentation site of Lithent, a lightweight virtual DOM library. It has server and client examples and an API table, and is registered under English and Korean routes.
+
 ## The issue
 
 **Issue:** [docs(site): add an SSR guide page](https://github.com/superlucky84/lithent/issues/125)

@@ -1,5 +1,7 @@
 # [Loom](https://github.com/ClickHouse/loom)
 
+I added a Python call example for the `code.bisect_candidates` operation to the docs of Loom, ClickHouse's memory and code-index service for AI agents. I also noted the PR history it needs and that its score ranks candidates without proving a cause.
+
 ## The issue
 
 **Issue:** [Code history and PRs: the code.bisect_candidates section has no call example](https://github.com/ClickHouse/loom/issues/633)

@@ -1,5 +1,7 @@
 # [Tracekit](https://github.com/Cygnux-Labs/Tracekit)
 
+I wrote an API reference for the signer's HTTPS RPC in Tracekit, a tool that records what AI agents do as signed logs. I also wrote a script that generates the field tables from the code and a test that fails when the page is out of date.
+
 ## The issue
 
 **Issue:** [Docs: an API reference for the signer's HTTPS RPC (POST /v2/rpc), schemas generated from the contract](https://github.com/Cygnux-Labs/Tracekit/issues/817)

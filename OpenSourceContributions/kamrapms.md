@@ -1,4 +1,7 @@
 # [Kamra PMS](https://github.com/Kamra-PMS/kamra-pms)
+
+I wrote a step-by-step tutorial for Kamra PMS, an open-source hotel management system, that shows Python developers how to build, register and test a country pack, the module that sets each country's tax and invoice rules.
+
 ## The issue
 
 **Issue:** [Docs: tutorial, write your first country pack](https://github.com/Kamra-PMS/kamra-pms/issues/258)
