@@ -27,16 +27,19 @@ Since most of my time there was documentation maintenance, it is quite difficult
   - [Deploying a stream or stream group](https://infozone.atlassian.net/wiki/x/KIC0RQ)
   - [Undeploying a stream or stream group](https://infozone.atlassian.net/wiki/x/MACmRQ)
  
-## Open Source contributions (last updated 23rd November 2026)
+## Open Source contributions (last updated 3rd December 2026)
 I have also contributed documentation work to open source projects on GitHub.
 
 <!-- CONTRIBUTIONS:START -->
 - [Aegis](https://github.com/antropos17/Aegis) ([Case Study](OpenSourceContributions/aegis.md))
+- [Commune](https://github.com/Haseeb-MernStack/commune) ([Case Study](OpenSourceContributions/commune.md))
 - [Floe](https://github.com/jannskiee/floe) ([Case Study](OpenSourceContributions/floe.md))
 - [Kamra PMS](https://github.com/Kamra-PMS/kamra-pms) ([Case Study](OpenSourceContributions/kamrapms.md))
 - [Lithent](https://github.com/superlucky84/lithent) ([Case Study](OpenSourceContributions/lithent.md))
 - [Loom](https://github.com/ClickHouse/loom) ([Case Study](OpenSourceContributions/loom.md))
 - [prod-forge/terraform](https://github.com/prod-forge/terraform) ([Case Study](OpenSourceContributions/prod-forge.md))
+- [Project name](https://github.com/owner/repo) ([Case Study](OpenSourceContributions/trail.md))
+- [Softagon Relay](https://github.com/SoftagonSistemas/whatsapp-gateway-relay-softagon) ([Case Study](OpenSourceContributions/whatsapp-gateway-relay-softagon.md))
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit) ([Case Study](OpenSourceContributions/tracekit.md))
 <!-- CONTRIBUTIONS:END -->
 
