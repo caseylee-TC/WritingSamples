@@ -27,7 +27,7 @@ Since most of my time there was documentation maintenance, it is quite difficult
   - [Deploying a stream or stream group](https://infozone.atlassian.net/wiki/x/KIC0RQ)
   - [Undeploying a stream or stream group](https://infozone.atlassian.net/wiki/x/MACmRQ)
  
-## Open Source contributions (last updated 3rd December 2026)
+## Open Source contributions (last updated 4th December 2026)
 I have also contributed documentation work to open source projects on GitHub.
 
 <!-- CONTRIBUTIONS:START -->
@@ -49,5 +49,7 @@ I have also contributed documentation work to open source projects on GitHub.
     - As a native speaker, I reviewed the Malay console text and documentation of Softagon Relay, a WhatsApp gateway, so they read as natural Malaysian Malay rather than Indonesian. I kept technical terms, translation keys and placeholders unchanged.
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit) ([Case Study](OpenSourceContributions/tracekit.md))
     - I wrote an API reference for the signer's HTTPS RPC in Tracekit, a tool that records what AI agents do as signed logs. I also wrote a script that generates the field tables from the code and a test that fails when the page is out of date.
+- [Trail · 研迹](https://github.com/ydflow/Trail) ([Case Study](OpenSourceContributions/trail.md))
+    - I wrote an English first-pull-request guide for Trail · 研迹, a local-first AI investment research desktop app whose contributing guide was only in Chinese. I translated its rules and PR template, checked them against the project's workflows and included a sample report from a test I ran offline.
 <!-- CONTRIBUTIONS:END -->
 
