@@ -1,14 +1,13 @@
 # WritingSamples
 Here are the links to my curated collection of my past works for companies I've worked before.
 
-Links are verified as of 10th August 2026 (certain links may be broken if content is archived)
 
 ## Esri
 I worked as a content developer to write weekly technical articles for their support knowledge base. We look through the support cases from their support backend, and identify issues faced by customers that have been resolved by our support staff to become topics for our articles. This would then create a knowledge base so that future similar cases that our support staff would encounter would be able to reference customers to directly, and reduce the overall calls coming in to our support.
 
 Our articles are researched, reproduced which required trained familiarity with Esri products, written in certain templates for standardized style, tested by technical editors, and verified by a copy editor before publishing. I eventually transitioned to a copy editor from my content developer role, gatekeeping and ensuring that articles written by our content developers abide by our writing standards, and have passed all checks before being published on the support knowledge base.
 
-Here are some of my sample work I've written as a content developer:
+Here are some of my sample work I've written as a content developer (Links are verified as of 10th August 2026. Certain links may be broken if the content is archived): 
 - [How To: Download and install an Esri software ISO file](https://support.esri.com/en-us/knowledge-base/how-to-download-and-install-an-esri-software-iso-file-000018784)
 - [How To: Turn on debug mode in logs for Drone2Map for ArcGIS](https://support.esri.com/en-us/knowledge-base/how-to-create-an-outline-around-features-000015558)
 - [Error: The network dataset has no edge elements. It may be unbuilt](https://support.esri.com/en-us/knowledge-base/error-the-network-dataset-has-no-edge-elements-it-may-b-000014772)
@@ -28,7 +27,7 @@ Since most of my time there was documentation maintenance, it is quite difficult
   - [Undeploying a stream or stream group](https://infozone.atlassian.net/wiki/x/MACmRQ)
  
 ## Open Source contributions (last updated 8th December 2026)
-I have also contributed documentation work to open source projects on GitHub.
+I have also contributed documentation work to open source projects on GitHub. You may also read the attached case study link in each project to read a more detailed breakdown of how I resolved their documentation issues.
 
 <!-- CONTRIBUTIONS:START -->
 - [Aegis](https://github.com/antropos17/Aegis) ([Case Study](OpenSourceContributions/aegis.md))
