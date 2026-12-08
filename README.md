@@ -27,12 +27,14 @@ Since most of my time there was documentation maintenance, it is quite difficult
   - [Deploying a stream or stream group](https://infozone.atlassian.net/wiki/x/KIC0RQ)
   - [Undeploying a stream or stream group](https://infozone.atlassian.net/wiki/x/MACmRQ)
  
-## Open Source contributions (last updated 4th December 2026)
+## Open Source contributions (last updated 8th December 2026)
 I have also contributed documentation work to open source projects on GitHub.
 
 <!-- CONTRIBUTIONS:START -->
 - [Aegis](https://github.com/antropos17/Aegis) ([Case Study](OpenSourceContributions/aegis.md))
     - I wrote a user guide for the **Compare a returned result** control in Aegis, a Windows app that monitors local AI agents. It explains how to import a result and read the **Changes** and **Coverage** sections, and what the comparison cannot check.
+- [Avenx-JS](https://github.com/Avenx-JS/avenx-js) ([Case Study](OpenSourceContributions/avenxjs.md))
+    - I documented the public exports of three plugins for Avenx.js, a JavaScript framework, and added a test to each plugin that fails when an export is neither documented nor marked internal. I wrote new sections in the charts, i18n and persistence guides, and I marked eleven chart helper functions as `@internal` in the type file. I did this with Claude's help, and I checked its work against the plugin source and by running every example myself.
 - [Commune](https://github.com/Haseeb-MernStack/commune) ([Case Study](OpenSourceContributions/commune.md))
     - I wrote an OpenAPI 3.1 reference by hand for Commune's API, covering 87 operations in 14 groups. I checked sign-in rules and rate limits against the code and listed where the existing docs disagreed with it.
 - [Floe](https://github.com/jannskiee/floe) ([Case Study](OpenSourceContributions/floe.md))
