@@ -26,7 +26,7 @@ Since most of my time there was documentation maintenance, it is quite difficult
   - [Deploying a stream or stream group](https://infozone.atlassian.net/wiki/x/KIC0RQ)
   - [Undeploying a stream or stream group](https://infozone.atlassian.net/wiki/x/MACmRQ)
  
-## Open Source contributions (last updated 8th December 2026)
+## Open Source contributions (last updated 9th December 2026)
 I have also contributed documentation work to open source projects on GitHub. You may also read the attached case study link in each project to read a more detailed breakdown of how I resolved their documentation issues.
 
 <!-- CONTRIBUTIONS:START -->
@@ -44,6 +44,8 @@ I have also contributed documentation work to open source projects on GitHub. Yo
     - I added a Server Rendering guide page to the documentation site of Lithent, a lightweight virtual DOM library. It has server and client examples and an API table, and is registered under English and Korean routes.
 - [Loom](https://github.com/ClickHouse/loom) ([Case Study](OpenSourceContributions/loom.md))
     - I added a Python call example for the `code.bisect_candidates` operation to the docs of Loom, ClickHouse's memory and code-index service for AI agents. I also noted the PR history it needs and that its score ranks candidates without proving a cause.
+- [Neo.mjs](https://github.com/neomjs/neo) ([Case Study](OpenSourceContributions/neo.md))
+    - I added a section about the grid's header command menu to the Grids guide of Neo.mjs, a JavaScript application engine. The section explains how to turn the menu on, change its commands and use it alongside the value filter menu. It includes a live preview that readers can click and a link to a fuller example. I wrote it with Claude's help, then edited and checked the work.
 - [prod-forge/terraform](https://github.com/prod-forge/terraform) ([Case Study](OpenSourceContributions/prod-forge.md))
     - I corrected an RDS connections alarm in this AWS Terraform setup whose text said "about 80%" for both environments, which is only right for dev. I fixed the wording across the alarm, variables and comments, and regenerated the module READMEs with terraform-docs.
 - [Softagon Relay](https://github.com/SoftagonSistemas/whatsapp-gateway-relay-softagon) ([Case Study](OpenSourceContributions/whatsapp-gateway-relay-softagon.md))
