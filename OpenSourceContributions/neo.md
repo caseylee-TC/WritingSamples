@@ -49,7 +49,7 @@ Developers building data grids with Neo.mjs who want to let their users sort, hi
 ## Result
 
 - **Pull request:** [#23701](https://github.com/neomjs/neo/pull/23701) (merged)
-- **Live page:** [Grids guide: Header Command Menu](https://github.com/neomjs/neo/blob/dev/learn/guides/datahandling/Grids.md#header-command-menu)
+- **Live page:** [Grids guide: Header Command Menu](https://neomjs.com/learn/guides/datahandling/Grids#header-command-menu)
 
 ## Challenges
 
